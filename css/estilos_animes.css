@@ -1,0 +1,113 @@
+body{
+    background-color: rgb(73, 71, 71);
+}
+/* --- ESTILOS PARA EL CATÁLOGO (ANIMES.PHP) --- */
+
+.titulo-seccion {
+    text-align: center;
+    color: #ffca28;
+    margin-top: 40px;
+    font-size: 2.5rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* Rejilla de 3 columnas */
+.grid-catalogo {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 columnas iguales */
+    gap: 30px; /* Espacio entre tarjetas */
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+/* Tarjeta individual */
+.card-catalogo {
+    background-color: #252525;
+    border-radius: 10px;
+    overflow: hidden;
+    text-decoration: none; /* Quitar subrayado del enlace */
+    color: white;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+    transition: transform 0.3s, box-shadow 0.3s;
+    display: flex;
+    flex-direction: column;
+    height: 100%; /* Para que todas midan lo mismo */
+}
+
+.card-catalogo:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(255, 202, 40, 0.2); /* Brillo dorado suave */
+    border: 1px solid #ffca28;
+}
+
+/* Imagen de la tarjeta */
+.img-catalogo-container {
+    width: 100%;
+    height: 250px; /* Altura fija para que todas sean iguales */
+    overflow: hidden;
+}
+
+.img-catalogo-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Recorta la imagen para llenar el hueco sin deformar */
+    transition: transform 0.5s;
+}
+
+.card-catalogo:hover .img-catalogo-container img {
+    transform: scale(1.05); /* Zoom suave al pasar el ratón */
+}
+
+/* Contenido de texto */
+.info-catalogo {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1; /* Ocupa el espacio restante */
+}
+
+.info-catalogo h3 {
+    margin: 0 0 10px 0;
+    color: #ffca28;
+    font-size: 1.4rem;
+}
+
+/* Truncar descripción (Puntos suspensivos) */
+.desc-corta {
+    font-size: 0.9rem;
+    color: #ccc;
+    margin-bottom: 15px;
+    
+    /* Magia CSS para cortar a las 3 líneas */
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.meta-datos {
+    margin-top: auto; /* Empuja esto al final de la tarjeta */
+    padding-top: 15px;
+    border-top: 1px solid #444;
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.9rem;
+    font-weight: bold;
+    color: #fff;
+}
+
+/* Responsive: En móviles se pone en 1 columna, en tablets en 2 */
+@media (max-width: 900px) {
+    .grid-catalogo {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .grid-catalogo {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,175 @@
+/* registro.css */
+
+/* --- ESTRUCTURA PRINCIPAL (Igual que login para coherencia) --- */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    
+    /* Fondo degradado */
+    background: linear-gradient(45deg, #000000, #383838ce);
+    background-size: cover;
+    background-attachment: fixed;
+    color: #f0f0f0;
+
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* --- CONTENEDOR DEL FORMULARIO --- */
+.form {
+    width: 100%;
+    max-width: 850px; 
+    background: rgb(0, 0, 0);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 16px;
+    padding: 2rem 2.5rem;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.267);
+    color: #f0f0f0;
+    margin: auto; 
+}
+
+/* --- TÍTULO --- */
+.textocont {
+    text-align: center;
+    font-size: 2.2rem;
+    font-weight: 700;
+    margin-bottom: 2rem;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+.total {
+    display: flex;
+    gap: 2.5rem;
+}
+
+.datos, .totti {
+    flex: 1 1 300px;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+/* Fieldset */
+.medio {
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 12px;
+    padding: 1.5rem;
+    background: rgb(0, 0, 0);
+}
+
+legend {
+    font-weight: 600;
+    padding: 0 0.5rem;
+    margin-left: 0.5rem;
+}
+
+/* --- INPUTS DE TEXTO --- */
+.part1, .nombre, .contrasenya, .gmail {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+
+.cositas label {
+    font-weight: 500;
+    margin-left: 2px;
+}
+
+.escinp {
+    width: 100%;
+    padding: 12px 15px;
+    background: rgba(0, 0, 0, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 8px;
+    font-size: 1rem;
+    color: #f0f0f0;
+    transition: all 0.2s ease-in-out;
+    box-sizing: border-box;
+}
+
+.escinp:focus {
+    outline: none;
+    border-color: #ffffff;
+    box-shadow: 0 0 0 3px rgba(247, 26, 26, 0.452);
+}
+
+/* --- OJO CONTRASEÑA --- */
+.inputmasojo {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+.imga {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+}
+#img-contrasenya {
+    width: 20px;
+    opacity: 0.7;
+    filter: invert(1); 
+}
+
+/* --- CHECKBOXES Y RADIO BUTTONS (Específico de Registro) --- */
+.sexo { 
+    font-weight: 600; 
+    font-size: 1.1rem;
+    align-items: left;
+}
+
+.sexobonito{
+    flex-wrap: wrap;
+}
+
+.sexo, .terminos {
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.75rem;
+    margin-top: 0.75rem;
+    font-weight: 400;
+    font-size: 1rem;
+}
+
+input[type="checkbox"], input[type="radio"] {
+    width: 1.2em;
+    height: 1.2em;
+    accent-color: #ff0000; /* Color rojo del tema */
+    cursor: pointer;
+}
+
+/* --- BOTÓN ENVIAR --- */
+.botonenviar {
+    margin-top: 2rem;
+    width: 100%;
+}
+
+.Enviar {
+    width: 100%;
+    background-color: #000000;
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    padding: 14px 32px;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.Enviar:hover {
+    background-color: #1a1a1a;
+    border-color: rgba(255, 255, 255, 0.6);
+}
+
+/* --- RESPONSIVE --- */
+@media (max-width: 768px) {
+    .form { padding: 1.5rem; }
+    .total { flex-direction: column; }
+}

@@ -1,0 +1,171 @@
+/* login.css */
+
+/* --- ESTRUCTURA PRINCIPAL Y FONDO --- */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    
+    /* Fondo degradado */
+    background: linear-gradient(45deg, #000000, #383838ce);
+    background-size: cover;
+    background-attachment: fixed;
+    color: #f0f0f0; /* Texto claro por defecto */
+
+    /* FLEXBOX PARA ORDENAR HEADER Y FORMULARIO */
+    display: flex;
+    flex-direction: column; /* Apila verticalmente */
+    min-height: 100vh;      /* Ocupa toda la pantalla */
+}
+
+/* --- CONTENEDOR DEL FORMULARIO --- */
+.form {
+    width: 100%;
+    max-width: 500px; /* Un poco más estrecho para Login queda mejor */
+    background: rgb(0, 0, 0);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 16px;
+    padding: 2rem 2.5rem;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.267);
+    color: #f0f0f0;
+    
+    /* CENTRADO MAGICO */
+    margin: auto; /* Esto centra el formulario en el espacio sobrante */
+}
+
+/* --- TITULOS --- */
+.textocont {
+    text-align: center;
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 2rem;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+/* --- ESTRUCTURA INTERNA --- */
+.total {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.medio {
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 12px;
+    padding: 1.5rem;
+    background: rgb(0, 0, 0);
+}
+
+legend {
+    font-weight: 600;
+    padding: 0 0.5rem;
+    margin-left: 0.5rem;
+}
+
+/* --- INPUTS Y LABELS --- */
+.part1 {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+}
+
+.nombre, .contrasenya {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.cositas label {
+    font-weight: 500;
+    margin-left: 2px;
+}
+
+.escinp {
+    width: 100%;
+    padding: 12px 15px;
+    background: rgba(0, 0, 0, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 8px;
+    font-size: 1rem;
+    color: #f0f0f0;
+    transition: all 0.2s ease-in-out;
+    box-sizing: border-box; /* Importante para que no se salga del borde */
+}
+
+.escinp::placeholder {
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.escinp:focus {
+    outline: none;
+    border-color: #000000;
+    box-shadow: 0 0 0 3px rgba(247, 26, 26, 0.452);
+}
+
+/* --- OJO DE CONTRASEÑA --- */
+.inputmasojo {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.imga {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+}
+
+#img-contrasenya {
+    width: 20px;
+    opacity: 0.7;
+    filter: invert(1); 
+}
+
+/* --- BOTÓN ENVIAR --- */
+.botonenviar {
+    margin-top: 1rem;
+}
+
+.Enviar {
+    width: 100%;
+    background-color: #000000; 
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    padding: 14px 32px;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.Enviar:hover {
+    background-color: #1a1a1a;
+    border-color: rgba(255, 255, 255, 0.6);
+}
+
+/* --- ALERTAS DE ERROR PHP --- */
+.alerta {
+    background-color: #ff0000; 
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    border-radius: 8px;
+    padding: 1rem;
+    margin-top: 1.5rem;
+    text-align: center;
+}
+
+.recu{
+    text-align: center;
+}
+
+.part1{
+    text-align: center;
+    color: white;
+    width: 100%;
+}

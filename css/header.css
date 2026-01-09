@@ -1,0 +1,86 @@
+/* header.css - Solo estilos de la barra de navegación */
+
+/* Estilos para los botones de Login/Sign Up */
+.crearPg {
+    width: 65px;
+    height: 17px;
+    background-color: rgb(252, 44, 44);
+    color: black;
+    font-weight: bolder;
+    border-radius: 10px;
+    cursor: pointer;
+    border: none; /* Añado esto para quitar el borde por defecto feo */
+    align-items: end;
+}
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.username {
+    margin-left: 100px;
+}
+.botones {
+    display: flex;           /* OBLIGATORIO: Pone los elementos en fila */
+    flex-direction: row;     /* Asegura que la dirección sea horizontal */
+    gap: 15px;               /* Espacio entre los botones */
+    align-items: center;     /* Los centra verticalmente */
+}
+/* La barra negra principal */
+.cabecera {
+    background: #1c1c1c;
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center; /* Esto centra verticalmente los elementos DENTRO de la barra */
+    position: sticky;
+    top: 0;
+    left: 0;             /* Asegura que empiece desde la izquierda */
+    width: 100%;         /* Asegura que ocupe todo el ancho */
+    z-index: 1000;
+    box-sizing: border-box; /* Para que el padding no aumente el ancho total */
+}
+
+.logo {
+    width: 50px; /* Ajustado un tamaño fijo para que no flote raro */
+    vertical-align: middle;
+}
+
+/* Título AnimeReviews */
+header h1 {
+    display: inline-block; /* Para que se ponga al lado del logo */
+    margin: 0 0 0 15px;
+    font-size: 1.8em;
+    cursor: pointer;
+    vertical-align: middle;
+    color: white;
+}
+
+/* Enlaces de navegación (Series | Pelis | Mangas) */
+.links {
+    display: flex;
+    gap: 30px;              /* Espacio limpio entre los enlaces (como tus botones) */
+    align-items: center;    /* CLAVE: Esto los centra verticalmente con el logo */
+    justify-content: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1em;       /* Un poco más grande para que se lea mejor */
+    transition: color 0.3s;
+    position: relative;     /* Necesario si quieres efectos chulos después */
+}
+
+nav a:hover {
+    color: #ff4b4b;
+}
+
+/* Clase 'active' para resaltar la página actual */
+.active {
+    color: #ff4b4b;
+    border-bottom: 2px solid #ff4b4b;
+}

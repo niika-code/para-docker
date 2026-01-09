@@ -1,0 +1,137 @@
+/* css/estilos_comentarios.css */
+
+/* Contenedor principal del formulario y la lista */
+.coments-container, .lista-comentarios {
+    max-width: 1000px;
+    margin: 40px auto;
+    background-color: #252525; /* Mismo gris que la ficha */
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+    padding: 20px;
+    color: #fff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Títulos de secciones */
+.coments-container legend, 
+.lista-comentarios h3 {
+    font-size: 1.8rem;
+    color: #ffca28; /* Dorado */
+    border-bottom: 2px solid #444;
+    padding-bottom: 10px;
+    width: 100%;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+/* --- Formulario --- */
+.comentarios {
+    border: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Área de texto */
+.comentarios_s {
+    width: 100%;
+    background-color: #333;
+    color: #fff;
+    border: 1px solid #444;
+    border-radius: 5px;
+    padding: 15px;
+    font-family: inherit;
+    resize: vertical;
+    box-sizing: border-box; /* Para que el padding no rompa el ancho */
+    transition: border-color 0.3s;
+}
+
+.comentarios_s:focus {
+    border-color: #ffca28;
+    outline: none;
+}
+
+/* Etiquetas */
+label {
+    font-weight: bold;
+    color: #aaa;
+    margin-bottom: 5px;
+}
+
+/* Botón de Enviar (Estilo similar a btn-volver) */
+.enviar {
+    padding: 12px 25px;
+    background-color: #ffca28;
+    color: #000;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 1rem;
+    align-self: flex-start; /* Alineado a la izquierda */
+    transition: background 0.3s;
+}
+
+.enviar:hover {
+    background-color: #ffc107;
+}
+
+/* --- Lista de Comentarios Existentes --- */
+
+.lista-comentarios {
+    margin-top: 30px;
+}
+
+.no-comentarios {
+    text-align: center;
+    color: #aaa;
+    font-style: italic;
+    padding: 20px;
+}
+
+/* Tarjeta individual de comentario */
+.comentario {
+    background-color: #2a2a2a; /* Ligeramente diferente al fondo */
+    border-left: 4px solid #ffca28; /* Borde dorado lateral decorativo */
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 4px;
+}
+
+.comentario strong {
+    color: #ffca28;
+    font-size: 1.1rem;
+}
+
+.comentario p {
+    margin: 5px 0;
+    line-height: 1.5;
+    color: #ddd;
+}
+
+.comentario .valoracion {
+    font-size: 0.9rem;
+    color: #ffd700; /* Color estrellas */
+    margin-bottom: 10px;
+}
+
+.estrella{
+width: 5%;
+}
+
+
+
+.fecha-comentario {
+    font-size: 0.8rem;
+    color: #777;
+    float: right;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .coments-container, .lista-comentarios {
+        margin: 20px 10px;
+    }
+}
